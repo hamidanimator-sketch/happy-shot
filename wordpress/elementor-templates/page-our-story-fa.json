@@ -1,0 +1,899 @@
+{
+  "content": [
+    {
+      "id": "d84f85d",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_image": {
+          "url": "/wp-content/uploads/happy-shot/story-editorial.jpg",
+          "id": "",
+          "source": "library"
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#123D2D",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.7,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "130",
+          "right": "0",
+          "bottom": "130",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "78",
+          "right": "0",
+          "bottom": "78",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "_css_classes": "hs-dark",
+        "structure": "10"
+      },
+      "elements": [
+        {
+          "id": "f0125c7",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "31d3f6b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "داستان ما",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#B6CBAA",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "b8e10ca",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "تخمیر،<br>پیش از آنکه مد شود.",
+                "header_size": "h1",
+                "align": "center",
+                "title_color": "#F7F6EE",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 42,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "bc5206a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>مدت‌ها پیش از آنکه نوشیدنی‌های گازدار به وجود بیایند، آشپزی ایرانی میوه، گیاه و سرکه را تخمیر می‌کرد تا طعمی برای تمام سال بسازد.</p>",
+                "text_color": "#D8E2D2",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "e6e28e7",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F6EE",
+        "padding": {
+          "unit": "px",
+          "top": "96",
+          "right": "0",
+          "bottom": "96",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "no",
+        "_css_classes": "hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "bf3277a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "419a5a0",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "/wp-content/uploads/happy-shot/philosophy-lifestyle.jpg",
+                  "id": "",
+                  "alt": "Fermentation heritage",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "center",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "22",
+                  "bottom": "22",
+                  "left": "22",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "3d6446f",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "52",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "9eae16d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "میراث",
+                "header_size": "h2",
+                "align": "right",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "81e7a59",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>تخمیر راهی برای نگه‌داشتن تابستان بود: ترش، شیرین، معطر و زنده. کاری که به زمان، دما و خودِ مواد تکیه داشت.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "dbbaeef",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F6EE",
+        "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "0",
+          "bottom": "96",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "10",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "no",
+        "_css_classes": "hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "68fa8fd",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "52",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "92ee411",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "مواد اولیه",
+                "header_size": "h2",
+                "align": "right",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "d66ebcc",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>ما به همان ایده وفادار ماندیم. میوه برای اسیدیتی و رایحه انتخاب می‌شود، گیاه برای عطرش، و چیزی افزوده نمی‌شود تا نوشیدنی شیرین‌تر از آنچه باید باشد شود.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "61f052a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "08911e6",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "/wp-content/uploads/happy-shot/flavor-apple.jpg",
+                  "id": "",
+                  "alt": "Natural ingredients",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "center",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "22",
+                  "bottom": "22",
+                  "left": "22",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "807830a",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F6EE",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "96",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "no",
+        "_css_classes": "hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "849cbcb",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "6f85306",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "/wp-content/uploads/happy-shot/hero-bottle.jpg",
+                  "id": "",
+                  "alt": "Happy Shot bottle",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "center",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "22",
+                  "bottom": "22",
+                  "left": "22",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "5bbb429",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "52",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "0e19599",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "نوآوری",
+                "header_size": "h2",
+                "align": "right",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "2beeda4",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>آنچه تازه است، کنترل است. تخمیر مدرن به ما اجازه می‌دهد طعمی را ثابت نگه داریم، آن را سالم بطری کنیم و بدون از دست دادن شخصیتش به سراسر کشور بفرستیم.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "3cb90ee",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#123D2D",
+        "padding": {
+          "unit": "px",
+          "top": "92",
+          "right": "0",
+          "bottom": "92",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "58",
+          "right": "0",
+          "bottom": "58",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 900,
+          "sizes": []
+        },
+        "_css_classes": "hs-dark hs-reveal",
+        "structure": "10"
+      },
+      "elements": [
+        {
+          "id": "b2891cb",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "27149c9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "&ldquo;نوشیدنی باید طعم چیزی را بدهد که از آن ساخته شده است.&rdquo;",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#F7F6EE",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.35,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f2e37be",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#DCE7D2",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "structure": "10"
+      },
+      "elements": [
+        {
+          "id": "ab989f7",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "0d3ef11",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "نتیجه را بچشید",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 26,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "44b924a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>نه طعم، یک رویکرد.</p>",
+                "text_color": "#5D6F62",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "edb3074",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 8,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "6ff3066",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "مشاهده طعم‌ها",
+                "link": {
+                  "url": "/fa/محصولات/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "align": "center",
+                "size": "md",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": false
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "999",
+                  "right": "999",
+                  "bottom": "999",
+                  "left": "999",
+                  "isLinked": false
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "32",
+                  "bottom": "15",
+                  "left": "32",
+                  "isLinked": false
+                },
+                "background_color": "#123D2D",
+                "button_text_color": "#F7F6EE",
+                "border_color": "#123D2D",
+                "button_background_hover_color": "#557B54",
+                "hover_color": "#F7F6EE",
+                "hover_border_color": "#557B54",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "none"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "داستان ما — داستان ما"
+}

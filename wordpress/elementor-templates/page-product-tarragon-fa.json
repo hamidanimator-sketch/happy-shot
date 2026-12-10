@@ -1,0 +1,1324 @@
+{
+  "content": [
+    {
+      "id": "37e2f7f",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#EEF2E1",
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "0",
+          "bottom": "76",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "44",
+          "right": "0",
+          "bottom": "48",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "no",
+        "_css_classes": "hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "b9bec0a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 44,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "20a3675",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "/wp-content/uploads/happy-shot/flavor-tarragon.jpg",
+                  "id": "",
+                  "alt": "Happy Shot Tarragon bottle",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "center",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "6335301",
+          "elType": "column",
+          "settings": {
+            "_column_size": 56,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "48",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "27b31c2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "گیاهی",
+                "header_size": "p",
+                "align": "right",
+                "title_color": "#6E8B3D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "cba90fe",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "ترخون",
+                "header_size": "h1",
+                "align": "right",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 54,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 42,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "e6c277e",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>ترخون با رایحه‌ای شبیه بادیان، زمزمه‌ای ملایم از شیرین‌بیان در حبابی لطیف و خشک.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "96bda6e",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 8,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "953f101",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "در یک نگاه",
+                "header_size": "p",
+                "align": "right",
+                "title_color": "#557B54",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            },
+            {
+              "id": "bdb32f8",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "text": "بطری شیشه‌ای ۲۵۰ میلی‌لیتر",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "e85ee07"
+                  },
+                  {
+                    "text": "نوشیدنی گازدار تخمیری",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f4eaf13"
+                  },
+                  {
+                    "text": "بدون شکر افزوده",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "e1292bb"
+                  },
+                  {
+                    "text": "بدون الکل",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "37c14a8"
+                  }
+                ],
+                "icon_color": "#C6A45C",
+                "text_color": "#18392D",
+                "space_between": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "text_typography_typography": "custom",
+                "text_typography_font_family": "Vazirmatn",
+                "text_typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "text_typography_font_weight": "400",
+                "text_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.5,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "e551e10",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "c520dbc",
+              "elType": "section",
+              "settings": {
+                "structure": "20",
+                "gap": "default",
+                "_css_classes": "hs-actions"
+              },
+              "elements": [
+                {
+                  "id": "789135c",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "3a500f2",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "درخواست همکاری تجاری",
+                        "link": {
+                          "url": "/fa/همکاری-در-پخش/",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "right",
+                        "size": "md",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": false
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "999",
+                          "right": "999",
+                          "bottom": "999",
+                          "left": "999",
+                          "isLinked": false
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "32",
+                          "bottom": "15",
+                          "left": "32",
+                          "isLinked": false
+                        },
+                        "background_color": "#123D2D",
+                        "button_text_color": "#F7F6EE",
+                        "border_color": "#123D2D",
+                        "button_background_hover_color": "#557B54",
+                        "hover_color": "#F7F6EE",
+                        "hover_border_color": "#557B54",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Vazirmatn",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 0,
+                          "sizes": []
+                        },
+                        "typography_text_transform": "none"
+                      },
+                      "elements": []
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "dc02ce9",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "0c49c21",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "همه‌ی طعم‌ها",
+                        "link": {
+                          "url": "/fa/محصولات/",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "right",
+                        "size": "md",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": false
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "999",
+                          "right": "999",
+                          "bottom": "999",
+                          "left": "999",
+                          "isLinked": false
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "32",
+                          "bottom": "15",
+                          "left": "32",
+                          "isLinked": false
+                        },
+                        "background_color": "rgba(0,0,0,0)",
+                        "button_text_color": "#123D2D",
+                        "border_color": "rgba(24,57,45,0.42)",
+                        "button_background_hover_color": "#123D2D",
+                        "hover_color": "#F7F6EE",
+                        "hover_border_color": "#123D2D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Vazirmatn",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 0,
+                          "sizes": []
+                        },
+                        "typography_text_transform": "none"
+                      },
+                      "elements": []
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "a66a37b",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "44",
+          "right": "0",
+          "bottom": "44",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "28",
+          "right": "0",
+          "bottom": "28",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "structure": "40"
+      },
+      "elements": [
+        {
+          "id": "ea1fece",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "ddc7be3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "۲۵۰ میلی‌لیتر",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 26,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "47457f2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "حجم بطری",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "75e3f9d",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "dd3426e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "تخمیری",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 26,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "531cc10",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "گاز طبیعی",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "50380f2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "65f80e1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "۰ گرم",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 26,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "f15ce17",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "شکر افزوده",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "7712760",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "e3d3f3c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "۰٪",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 26,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "94ebdd5",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "الکل",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "6e7a5bf",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F6EE",
+        "padding": {
+          "unit": "px",
+          "top": "96",
+          "right": "0",
+          "bottom": "96",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "extended",
+        "_css_classes": "hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "56fbc88",
+          "elType": "column",
+          "settings": {
+            "_column_size": 52,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "fd5e697",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "ماده‌ی اصلی",
+                "header_size": "h2",
+                "align": "right",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "dd4bf63",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>ترخون در پایان فرایند افزوده می‌شود تا رایحه‌ی لطیف بادیانش از تخمیر جان سالم به در ببرد.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "b9ed7ce",
+          "elType": "column",
+          "settings": {
+            "_column_size": 48,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "a6e00ec",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "/wp-content/uploads/happy-shot/philosophy-lifestyle.jpg",
+                  "id": "",
+                  "alt": "Fresh ingredients for Happy Shot",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "center",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "7143f91",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#123D2D",
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "0",
+          "bottom": "88",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "extended",
+        "_css_classes": "hs-dark hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "b3feb58",
+          "elType": "column",
+          "settings": {
+            "_column_size": 56,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "99a9ebe",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "تخمیر طبیعی چگونه کار می‌کند",
+                "header_size": "h2",
+                "align": "right",
+                "title_color": "#F7F6EE",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "1f179a5",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>میوه و گیاه با آب و مایه‌ی تخمیر همراه می‌شوند. در طول چند روز، قندهای طبیعی آرام‌آرام تبدیل می‌شوند و دی‌اکسید کربن درون بطری شکل می‌گیرد.</p>",
+                "text_color": "#C3D3BC",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "fc40b9a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>هیچ گازی تزریق نمی‌شود و هیچ مرحله‌ای شتاب نمی‌گیرد. حباب‌هایی که می‌چشید، بخش دیدنی همین فرایند است.</p>",
+                "text_color": "#C3D3BC",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "55c9a2f",
+          "elType": "column",
+          "settings": {
+            "_column_size": 44,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "2702612",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "/wp-content/uploads/happy-shot/story-editorial.jpg",
+                  "id": "",
+                  "alt": "Natural fermentation",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "center",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "15ea3f2",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#DCE7D2",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "structure": "10"
+      },
+      "elements": [
+        {
+          "id": "d27614c",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "d00e338",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "به این طعم علاقه‌مندید؟",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 26,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "1798599",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>ما با واردکنندگان، پخش‌کنندگان و فروشگاه‌های زنجیره‌ای در ایران و خارج از ایران همکاری می‌کنیم.</p>",
+                "text_color": "#5D6F62",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "44bab8a",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 8,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "2a8db26",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "درخواست همکاری تجاری",
+                "link": {
+                  "url": "/fa/همکاری-در-پخش/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "align": "center",
+                "size": "md",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": false
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "999",
+                  "right": "999",
+                  "bottom": "999",
+                  "left": "999",
+                  "isLinked": false
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "32",
+                  "bottom": "15",
+                  "left": "32",
+                  "isLinked": false
+                },
+                "background_color": "#123D2D",
+                "button_text_color": "#F7F6EE",
+                "border_color": "#123D2D",
+                "button_background_hover_color": "#557B54",
+                "hover_color": "#F7F6EE",
+                "hover_border_color": "#557B54",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "none"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "ترخون — "
+}

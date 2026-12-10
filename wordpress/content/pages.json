@@ -1,0 +1,427 @@
+{
+  "site": {
+    "name": "HAPPY SHOT",
+    "company": "Karman Ardeshir Kousha"
+  },
+  "languages": [
+    {
+      "slug": "fa",
+      "name": "فارسی",
+      "locale": "fa_IR",
+      "rtl": true,
+      "default": true
+    },
+    {
+      "slug": "en",
+      "name": "English",
+      "locale": "en_US",
+      "rtl": false,
+      "default": false
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "order": 1,
+      "front": true,
+      "parent": null,
+      "nav": "home",
+      "nav_cta": false,
+      "slug": {
+        "fa": "خانه",
+        "en": "home"
+      },
+      "title": {
+        "en": "Home",
+        "fa": "خانه"
+      },
+      "template": {
+        "fa": "page-home-fa.json",
+        "en": "page-home-en.json"
+      },
+      "meta": {
+        "fa": "هپی‌شات — تخمیر طبیعی، طراوت متفاوت. نوشیدنی گازدار تخمیری پرمیوم با میوه و ترکیبات گیاهی، بدون شکر افزوده، بطری شیشه‌ای ۲۵۰ میلی‌لیتر.",
+        "en": "Happy Shot — natural fermentation, pure refreshment. Premium fermented carbonated drinks made with fruit and botanicals, no added sugar, 250 ml glass bottles."
+      }
+    },
+    {
+      "key": "products",
+      "order": 2,
+      "front": false,
+      "parent": null,
+      "nav": "products",
+      "nav_cta": false,
+      "slug": {
+        "fa": "محصولات",
+        "en": "products"
+      },
+      "title": {
+        "en": "Products",
+        "fa": "محصولات"
+      },
+      "template": {
+        "fa": "page-products-fa.json",
+        "en": "page-products-en.json"
+      },
+      "meta": {
+        "fa": "نه طعم هپی‌شات را ببینید: طعم‌های میوه‌ای، گیاهی و کافئین‌دار در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل.",
+        "en": "Explore the nine Happy Shot flavors: fruit, botanical and caffeinated fermented drinks in 250 ml glass bottles. No added sugar, no alcohol."
+      }
+    },
+    {
+      "key": "our-story",
+      "order": 3,
+      "front": false,
+      "parent": null,
+      "nav": "story",
+      "nav_cta": false,
+      "slug": {
+        "fa": "داستان-ما",
+        "en": "our-story"
+      },
+      "title": {
+        "en": "Our Story",
+        "fa": "داستان ما"
+      },
+      "template": {
+        "fa": "page-our-story-fa.json",
+        "en": "page-our-story-en.json"
+      },
+      "meta": {
+        "fa": "داستان هپی‌شات: میراث تخمیر، مواد اولیه‌ی طبیعی و نوآوری مدرن در نوشیدنی.",
+        "en": "The story of Happy Shot: fermentation heritage, natural ingredients and modern beverage innovation."
+      }
+    },
+    {
+      "key": "about-us",
+      "order": 4,
+      "front": false,
+      "parent": null,
+      "nav": "about",
+      "nav_cta": false,
+      "slug": {
+        "fa": "درباره-ما",
+        "en": "about-us"
+      },
+      "title": {
+        "en": "About Us",
+        "fa": "درباره ما"
+      },
+      "template": {
+        "fa": "page-about-us-fa.json",
+        "en": "page-about-us-en.json"
+      },
+      "meta": {
+        "fa": "کارمان اردشیر کوشا، شرکت پشت برند هپی‌شات: ترکیبات طبیعی، تخمیر کنترل‌شده و رویکردی کیفیت‌محور در تولید نوشیدنی.",
+        "en": "Karman Ardeshir Kousha, the company behind Happy Shot: natural ingredients, controlled fermentation and a quality-first approach to beverages."
+      }
+    },
+    {
+      "key": "contact",
+      "order": 5,
+      "front": false,
+      "parent": null,
+      "nav": "contact",
+      "nav_cta": false,
+      "slug": {
+        "fa": "تماس-با-ما",
+        "en": "contact"
+      },
+      "title": {
+        "en": "Contact Us",
+        "fa": "تماس با ما"
+      },
+      "template": {
+        "fa": "page-contact-fa.json",
+        "en": "page-contact-en.json"
+      },
+      "meta": {
+        "fa": "تماس با هپی‌شات برای همکاری در پخش، فروش عمده، صادرات و ارتباط با رسانه.",
+        "en": "Contact Happy Shot for distribution, wholesale, export and press inquiries."
+      }
+    },
+    {
+      "key": "distributor-partnership",
+      "order": 6,
+      "front": false,
+      "parent": null,
+      "nav": "distributor",
+      "nav_cta": true,
+      "slug": {
+        "fa": "همکاری-در-پخش",
+        "en": "distributor-partnership"
+      },
+      "title": {
+        "en": "Distributor Partnership",
+        "fa": "همکاری در پخش"
+      },
+      "template": {
+        "fa": "page-distributor-partnership-fa.json",
+        "en": "page-distributor-partnership-en.json"
+      },
+      "meta": {
+        "fa": "شریک پخش هپی‌شات شوید. واردکنندگان، پخش‌کنندگان و فروشگاه‌ها: درخواست نمونه و شرایط همکاری.",
+        "en": "Become a Happy Shot distribution partner. Importers, distributors and retailers: request samples and terms."
+      }
+    },
+    {
+      "key": "product-apple",
+      "order": 10,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "سیب",
+        "en": "apple"
+      },
+      "title": {
+        "en": "Apple",
+        "fa": "سیب"
+      },
+      "template": {
+        "fa": "page-product-apple-fa.json",
+        "en": "page-product-apple-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Apple — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات سیب — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "apple"
+    },
+    {
+      "key": "product-grape",
+      "order": 11,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "انگور",
+        "en": "grape"
+      },
+      "title": {
+        "en": "Grape",
+        "fa": "انگور"
+      },
+      "template": {
+        "fa": "page-product-grape-fa.json",
+        "en": "page-product-grape-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Grape — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات انگور — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "grape"
+    },
+    {
+      "key": "product-barberry",
+      "order": 12,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "زرشک",
+        "en": "barberry"
+      },
+      "title": {
+        "en": "Barberry",
+        "fa": "زرشک"
+      },
+      "template": {
+        "fa": "page-product-barberry-fa.json",
+        "en": "page-product-barberry-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Barberry — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات زرشک — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "barberry"
+    },
+    {
+      "key": "product-date",
+      "order": 13,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "خرما",
+        "en": "date"
+      },
+      "title": {
+        "en": "Date",
+        "fa": "خرما"
+      },
+      "template": {
+        "fa": "page-product-date-fa.json",
+        "en": "page-product-date-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Date — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات خرما — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "date"
+    },
+    {
+      "key": "product-lemon-ginger",
+      "order": 14,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "لیمو و زنجبیل",
+        "en": "lemon-ginger"
+      },
+      "title": {
+        "en": "Lemon & Ginger",
+        "fa": "لیمو و زنجبیل"
+      },
+      "template": {
+        "fa": "page-product-lemon-ginger-fa.json",
+        "en": "page-product-lemon-ginger-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Lemon & Ginger — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات لیمو و زنجبیل — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "lemon-ginger"
+    },
+    {
+      "key": "product-mint",
+      "order": 15,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "نعنا",
+        "en": "mint"
+      },
+      "title": {
+        "en": "Mint",
+        "fa": "نعنا"
+      },
+      "template": {
+        "fa": "page-product-mint-fa.json",
+        "en": "page-product-mint-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Mint — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات نعنا — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "mint"
+    },
+    {
+      "key": "product-rosemary",
+      "order": 16,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "رزماری",
+        "en": "rosemary"
+      },
+      "title": {
+        "en": "Rosemary",
+        "fa": "رزماری"
+      },
+      "template": {
+        "fa": "page-product-rosemary-fa.json",
+        "en": "page-product-rosemary-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Rosemary — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات رزماری — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "rosemary"
+    },
+    {
+      "key": "product-tarragon",
+      "order": 17,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "ترخون",
+        "en": "tarragon"
+      },
+      "title": {
+        "en": "Tarragon",
+        "fa": "ترخون"
+      },
+      "template": {
+        "fa": "page-product-tarragon-fa.json",
+        "en": "page-product-tarragon-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Tarragon — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات ترخون — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "tarragon"
+    },
+    {
+      "key": "product-coffee",
+      "order": 18,
+      "front": false,
+      "parent": "products",
+      "nav": null,
+      "nav_cta": false,
+      "slug": {
+        "fa": "قهوه",
+        "en": "coffee"
+      },
+      "title": {
+        "en": "Coffee",
+        "fa": "قهوه"
+      },
+      "template": {
+        "fa": "page-product-coffee-fa.json",
+        "en": "page-product-coffee-en.json"
+      },
+      "meta": {
+        "en": "Happy Shot Coffee — a fermented, naturally carbonated drink in a 250 ml glass bottle. No added sugar, no alcohol.",
+        "fa": "هپی‌شات قهوه — نوشیدنی تخمیری و گازدار طبیعی در بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده، بدون الکل."
+      },
+      "product": "coffee"
+    }
+  ],
+  "nav": {
+    "fa": {
+      "home": "خانه",
+      "products": "محصولات",
+      "story": "داستان ما",
+      "about": "درباره ما",
+      "contact": "تماس با ما",
+      "distributor": "همکاری در پخش"
+    },
+    "en": {
+      "home": "Home",
+      "products": "Products",
+      "story": "Our Story",
+      "about": "About Us",
+      "contact": "Contact",
+      "distributor": "Become a Distributor"
+    }
+  },
+  "footer": {
+    "fa": {
+      "brand_note": "نوشیدنی گازدار تخمیری پرمیوم، تهیه‌شده از میوه و ترکیبات گیاهی. بطری شیشه‌ای ۲۵۰ میلی‌لیتر. بدون شکر افزوده. بدون الکل.",
+      "products_title": "محصولات",
+      "company_title": "شرکت",
+      "contact_title": "تماس",
+      "copyright": "© ۲۰۲۶ هپی‌شات — کارمان اردشیر کوشا. تمام حقوق محفوظ است."
+    },
+    "en": {
+      "brand_note": "A premium fermented carbonated beverage made with fruit and botanical ingredients. 250 ml glass bottle. No added sugar. No alcohol.",
+      "products_title": "Products",
+      "company_title": "Company",
+      "contact_title": "Contact",
+      "copyright": "© 2026 Happy Shot — Karman Ardeshir Kousha. All rights reserved."
+    }
+  }
+}

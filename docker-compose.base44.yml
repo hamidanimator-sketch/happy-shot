@@ -1,0 +1,93 @@
+# Happy Shot — Base44 sandbox environment (NOT part of the WordPress deliverable).
+#
+# Runs the real WordPress site from source so the design can be reviewed and the
+# Elementor Free templates tested: WordPress + MariaDB + a one-shot wp-cli
+# bootstrap that installs Astra/Elementor/Polylang/Fluent Forms, activates the
+# Happy Shot child theme and imports every page.
+#
+# The theme directory is bind-mounted, so editing the theme in the editor is
+# live. Page content lives in the database (Elementor), exactly like production.
+#
+# Local run:  docker compose -f docker-compose.base44.yml up -d --build
+
+name: happy-shot
+
+services:
+  db:
+    image: mariadb:10.11
+    restart: on-failure
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: wordpress
+      MARIADB_ROOT_PASSWORD: wordpress-root
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  wordpress:
+    image: wordpress:php8.2-apache
+    restart: on-failure
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      HS_SITE_URL: "https://3000-${BASE44_PUBLIC_HOST_SUFFIX:-localhost:3000}"
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_HOME', getenv('HS_SITE_URL') ?: 'http://localhost:3000');
+        define('WP_SITEURL', getenv('HS_SITE_URL') ?: 'http://localhost:3000');
+        define('FS_METHOD', 'direct');
+        define('DISALLOW_FILE_EDIT', true);
+        define('AUTOMATIC_UPDATER_DISABLED', true);
+    volumes:
+      - wp_core:/var/www/html
+      - ${BASE44_PROJECT_ROOT}/wordpress/wp-content/themes/happy-shot-astra-child:/var/www/html/wp-content/themes/happy-shot-astra-child
+      - ${BASE44_PROJECT_ROOT}/wordpress/assets/images:/hs-assets:ro
+    healthcheck:
+      test: ["CMD-SHELL", "php -r '$$h=@get_headers(\"http://127.0.0.1/wp-login.php\"); exit(($$h && preg_match(\"/\\\\s(200|301|302)\\\\s/\", $$h[0]))?0:1);'"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+
+  bootstrap:
+    image: wordpress:cli-php8.2
+    restart: "no"
+    depends_on:
+      db:
+        condition: service_healthy
+      wordpress:
+        condition: service_healthy
+    user: "33:33"
+    working_dir: /var/www/html
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      HS_SITE_URL: "https://3000-${BASE44_PUBLIC_HOST_SUFFIX:-localhost:3000}"
+      HS_ADMIN_USER: ${HS_ADMIN_USER:-admin}
+      HS_ADMIN_PASSWORD: ${HS_ADMIN_PASSWORD:-happyshot}
+      HS_ADMIN_EMAIL: ${HS_ADMIN_EMAIL:-admin@example.com}
+      HS_CONTENT_DIR: /hs/content
+      HS_ASSETS_DIR: /hs/assets/images
+    volumes:
+      - wp_core:/var/www/html
+      - ${BASE44_PROJECT_ROOT}/wordpress:/hs:ro
+      - ${BASE44_PROJECT_ROOT}/wordpress/wp-content/themes/happy-shot-astra-child:/var/www/html/wp-content/themes/happy-shot-astra-child
+      - ${BASE44_PROJECT_ROOT}/dev-sandbox:/sandbox:ro
+    entrypoint: ["/bin/sh", "/sandbox/bootstrap.sh"]
+
+volumes:
+  db_data:
+  wp_core:

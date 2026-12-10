@@ -1,0 +1,513 @@
+{
+  "content": [
+    {
+      "id": "e39c979",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#123D2D",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "0",
+          "bottom": "20",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "0",
+          "bottom": "12",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "_css_classes": "hs-dark hs-reveal",
+        "structure": "10"
+      },
+      "elements": [
+        {
+          "id": "9be27e2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "15b212b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "By the Numbers",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#B6CBAA",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 3.3,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "09e32f1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Happy Shot Today",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#F7F6EE",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "db8df61",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "e236dea",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#123D2D",
+        "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "0",
+          "bottom": "30",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "10",
+          "right": "0",
+          "bottom": "20",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "_css_classes": "hs-dark hs-reveal",
+        "structure": "40"
+      },
+      "elements": [
+        {
+          "id": "e8c8011",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "9524004",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "9",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#C6A45C",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 58,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "_css_classes": "hs-stat__value"
+              },
+              "elements": []
+            },
+            {
+              "id": "c8570b3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Product Flavors",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#B6CBAA",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-stat__label"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "8598f76",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "99f5a3c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "—",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#C6A45C",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 58,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "_css_classes": "hs-stat__value"
+              },
+              "elements": []
+            },
+            {
+              "id": "e809c33",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Markets",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#B6CBAA",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-stat__label"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "b90622e",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "82e5d5c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "—",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#C6A45C",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 58,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "_css_classes": "hs-stat__value"
+              },
+              "elements": []
+            },
+            {
+              "id": "5210c9b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Distribution Partners",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#B6CBAA",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-stat__label"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "17ab7c1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "6f4e6c2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "—",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#C6A45C",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 58,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "_css_classes": "hs-stat__value"
+              },
+              "elements": []
+            },
+            {
+              "id": "fe9e5c8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Years of Experience",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#B6CBAA",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-stat__label"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "aa1c131",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#123D2D",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "54",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "34",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "default",
+        "_css_classes": "hs-dark",
+        "structure": "10"
+      },
+      "elements": [
+        {
+          "id": "a0719b0",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "aba4a0c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Placeholder figures — replace with confirmed numbers in Elementor.</p>",
+                "text_color": "#8FA989",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.8,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Section: stats (en)"
+}

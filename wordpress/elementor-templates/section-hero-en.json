@@ -1,0 +1,430 @@
+{
+  "content": [
+    {
+      "id": "6f8ea23",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#DCE7D2",
+        "padding": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "46",
+          "right": "0",
+          "bottom": "54",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "no",
+        "_css_classes": "hs-hero hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "336ac37",
+          "elType": "column",
+          "settings": {
+            "_column_size": 52,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "1f42bfc",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Natural Goodness",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#557B54",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 3.3,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "f31ee22",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Natural Fermentation.<br>Pure Refreshment.",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 62,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.06,
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 46,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 33,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "c6a26df",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Discover a new generation of refreshing beverages crafted with fruit, botanical ingredients and the natural art of fermentation.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Jost",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17.5,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.8,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "84c60ce",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "dd3f124",
+              "elType": "section",
+              "settings": {
+                "structure": "20",
+                "gap": "default",
+                "_css_classes": "hs-actions"
+              },
+              "elements": [
+                {
+                  "id": "fab0699",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "d7c9292",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Explore Our Flavors",
+                        "link": {
+                          "url": "/en/products/",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "left",
+                        "size": "md",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": false
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "999",
+                          "right": "999",
+                          "bottom": "999",
+                          "left": "999",
+                          "isLinked": false
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "34",
+                          "bottom": "17",
+                          "left": "34",
+                          "isLinked": false
+                        },
+                        "background_color": "#123D2D",
+                        "button_text_color": "#F7F6EE",
+                        "border_color": "#123D2D",
+                        "button_background_hover_color": "#557B54",
+                        "hover_color": "#F7F6EE",
+                        "hover_border_color": "#557B54",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Jost",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.9,
+                          "sizes": []
+                        },
+                        "typography_text_transform": "uppercase"
+                      },
+                      "elements": []
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "b4fa79c",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "bdbe499",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Become a Distributor",
+                        "link": {
+                          "url": "/en/distributor-partnership/",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "left",
+                        "size": "md",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": false
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "999",
+                          "right": "999",
+                          "bottom": "999",
+                          "left": "999",
+                          "isLinked": false
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "17",
+                          "right": "34",
+                          "bottom": "17",
+                          "left": "34",
+                          "isLinked": false
+                        },
+                        "background_color": "rgba(0,0,0,0)",
+                        "button_text_color": "#123D2D",
+                        "border_color": "rgba(24,57,45,0.42)",
+                        "button_background_hover_color": "#123D2D",
+                        "hover_color": "#F7F6EE",
+                        "hover_border_color": "#123D2D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Jost",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.9,
+                          "sizes": []
+                        },
+                        "typography_text_transform": "uppercase"
+                      },
+                      "elements": []
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "2c8ef66",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "8f3f3ae",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "text": "No added sugar",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "fb75a8f"
+                  },
+                  {
+                    "text": "Natural carbonation",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "4a68641"
+                  },
+                  {
+                    "text": "250 ml glass bottle",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "758a0e6"
+                  }
+                ],
+                "icon_color": "#C6A45C",
+                "text_color": "#5D6F62",
+                "space_between": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "view": "inline",
+                "align": "left",
+                "text_typography_typography": "custom",
+                "text_typography_font_family": "Jost",
+                "text_typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "text_typography_font_weight": "400",
+                "text_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.5,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "2a7c98e",
+          "elType": "column",
+          "settings": {
+            "_column_size": 48,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "7573549",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "/wp-content/uploads/happy-shot/hero-bottle.jpg",
+                  "id": "",
+                  "alt": "Happy Shot 250 ml glass bottle",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "center",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": false
+                },
+                "_css_classes": "hs-hero__bottle"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Section: hero (en)"
+}

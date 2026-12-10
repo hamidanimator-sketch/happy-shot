@@ -1,0 +1,24 @@
+/*
+Theme Name:   Happy Shot — Astra Child
+Theme URI:    https://example.com/happy-shot
+Description:  Premium bilingual (Persian RTL / English LTR) child theme for Astra Free, built for Elementor Free, Polylang Free and a free form plugin. No Elementor Pro, no premium plugins. The design system lives in assets/css/happy-shot.css so it stays versionable while every page stays editable in Elementor.
+Author:       Karman Ardeshir Kousha — Happy Shot
+Author URI:   https://example.com
+Template:     astra
+Version:      1.0.0
+Requires PHP: 7.4
+License:      GNU General Public License v2 or later
+License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  happy-shot
+Tags:         rtl-language-support, custom-colors, custom-menu, custom-logo, editor-style, featured-images, translation-ready
+*/
+
+/*
+ * This file only carries the child theme header.
+ *
+ * All visual rules are enqueued from:
+ *   assets/css/fonts.css       self-hosted Vazirmatn / Playfair Display / Jost
+ *   assets/css/happy-shot.css  design system (loaded as happy-shot-rtl.css in RTL)
+ *
+ * Do not paste page styles here — edit the CSS files above instead.
+ */

@@ -1,0 +1,68 @@
+/*!
+ * Happy Shot — RTL refinements (Persian)
+ * Loaded *in addition to* happy-shot.css when the current language is RTL.
+ * Elementor already mirrors its flex columns; this file handles the details
+ * flexbox cannot: type, tracking, icon spacing and directional offsets.
+ */
+
+body.rtl {
+	direction: rtl;
+	text-align: right;
+}
+
+body.rtl h1,
+body.rtl h2,
+body.rtl h3 {
+	letter-spacing: 0;
+}
+
+/* Persian reads better with slightly more air between lines. */
+body.rtl p,
+body.rtl li {
+	line-height: 2;
+}
+
+/* Numerals and Latin fragments inside Persian copy */
+body.rtl .hs-ltr-inline {
+	direction: ltr;
+	unicode-bidi: embed;
+	display: inline-block;
+}
+
+/* Icons sit before the text on the right-hand side. */
+body.rtl .hs-icon-box .elementor-icon-box-icon {
+	margin-left: 14px;
+	margin-right: 0;
+}
+
+body.rtl .hs-card .elementor-widget-button .elementor-button {
+	border-radius: 0;
+}
+
+/* Elementor's heading/text alignment is set per widget; make sure inline
+   flex rows (icon lists, social rows) start from the right. */
+body.rtl .elementor-icon-list-item,
+body.rtl .elementor-social-icons-wrapper,
+body.rtl .hs-social {
+	direction: rtl;
+}
+
+body.rtl .elementor-icon-list-icon {
+	margin-left: 10px;
+	margin-right: 0;
+}
+
+/* The hero glow and the other inset-inline offsets already flip with the
+   document direction. Product photography is never mirrored — a flipped label
+   would read backwards. */
+
+/* Astra mobile drawer */
+body.rtl .ast-mobile-header-content,
+body.rtl .main-header-menu {
+	text-align: right;
+}
+
+body.rtl .menu-item.hs-lang-menu-item {
+	border-inline-start: 0;
+	border-inline-end: 1px solid var(--hs-line);
+}

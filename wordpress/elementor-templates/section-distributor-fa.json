@@ -1,0 +1,339 @@
+{
+  "content": [
+    {
+      "id": "47ddae0",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F6EE",
+        "padding": {
+          "unit": "px",
+          "top": "104",
+          "right": "0",
+          "bottom": "104",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "58",
+          "right": "0",
+          "bottom": "58",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "extended",
+        "_css_classes": "hs-reveal",
+        "structure": "20"
+      },
+      "elements": [
+        {
+          "id": "2a8d1f0",
+          "elType": "column",
+          "settings": {
+            "_column_size": 48,
+            "_inline_size": null,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "b259ce9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "همکاری",
+                "header_size": "p",
+                "align": "right",
+                "title_color": "#557B54",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "_css_classes": "hs-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "a39a128",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "فرصتی تازه در بازار نوشیدنی.",
+                "header_size": "h2",
+                "align": "right",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 33,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 27,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "b64570f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>هپی‌شات در حال ساختن برندی متمایز برای مصرف‌کننده‌ی امروز و شرکای تجاری حرفه‌ای است که به دنبال نوشیدنی‌های نوآورانه، با طراوت و سلامت‌محور هستند.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "7ec3876",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 8,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "45da4bb",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "شریک پخش ما شوید",
+                "link": {
+                  "url": "/fa/همکاری-در-پخش/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "align": "right",
+                "size": "md",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": false
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "999",
+                  "right": "999",
+                  "bottom": "999",
+                  "left": "999",
+                  "isLinked": false
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "32",
+                  "bottom": "15",
+                  "left": "32",
+                  "isLinked": false
+                },
+                "background_color": "#123D2D",
+                "button_text_color": "#F7F6EE",
+                "border_color": "#123D2D",
+                "button_background_hover_color": "#557B54",
+                "hover_color": "#F7F6EE",
+                "hover_border_color": "#557B54",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_text_transform": "none"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "e04edab",
+          "elType": "column",
+          "settings": {
+            "_column_size": 52,
+            "_inline_size": null,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "padding": {
+              "unit": "px",
+              "top": "34",
+              "right": "34",
+              "bottom": "34",
+              "left": "34",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "22",
+              "right": "22",
+              "bottom": "24",
+              "left": "22",
+              "isLinked": false
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": false
+            },
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "132b073",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "درخواست همکاری",
+                "header_size": "h3",
+                "align": "right",
+                "title_color": "#18392D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 19,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "c601c44",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>درباره‌ی شرکت خود بنویسید تا با شما تماس بگیریم.</p>",
+                "text_color": "#5D6F62",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14.5,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.0,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "6eb5318",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "settings": {
+                "shortcode": "[hs_form type=\"distributor\"]"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Section: distributor (fa)"
+}

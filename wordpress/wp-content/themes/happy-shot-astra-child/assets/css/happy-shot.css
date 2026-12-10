@@ -1,0 +1,1025 @@
+/*!
+ * Happy Shot — design system
+ * ---------------------------------------------------------------
+ * Loaded on every page, before the Elementor page CSS. Elementor owns the
+ * per-section design (so the owner can edit it); this file owns the brand
+ * chrome: header, footer, type scale, cards, forms and motion.
+ *
+ * Palette
+ *   Forest green    #123D2D
+ *   Botanical green #557B54
+ *   Soft sage       #DCE7D2
+ *   Warm ivory      #F7F6EE
+ *   Ink             #18392D
+ *   Muted gold      #C6A45C
+ */
+
+:root {
+	--hs-forest: #123d2d;
+	--hs-botanical: #557b54;
+	--hs-sage: #dce7d2;
+	--hs-ivory: #f7f6ee;
+	--hs-white: #ffffff;
+	--hs-ink: #18392d;
+	--hs-gold: #c6a45c;
+	--hs-muted: #5d6f62;
+	--hs-line: rgba(24, 57, 45, 0.12);
+	--hs-serif: 'Playfair Display', 'Times New Roman', serif;
+	--hs-sans: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+	--hs-fa: 'Vazirmatn', Tahoma, sans-serif;
+	--hs-shadow: 0 30px 60px -34px rgba(18, 61, 45, 0.38);
+	--hs-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* ---------------------------------------------------------------- base */
+
+html {
+	-webkit-text-size-adjust: 100%;
+	scroll-behavior: smooth;
+}
+
+body,
+body.ast-separate-container,
+body.ast-plain-container {
+	background-color: var(--hs-ivory);
+	color: var(--hs-ink);
+	font-family: var(--hs-sans);
+	font-size: 16.5px;
+	line-height: 1.75;
+	font-weight: 400;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body.rtl {
+	font-family: var(--hs-fa);
+	font-size: 16px;
+	line-height: 1.95;
+}
+
+h1, h2, h3, h4, h5, h6,
+.entry-content h1, .entry-content h2, .entry-content h3 {
+	font-family: var(--hs-serif);
+	font-weight: 400;
+	color: var(--hs-ink);
+	line-height: 1.1;
+	letter-spacing: -0.012em;
+}
+
+body.rtl h1, body.rtl h2, body.rtl h3, body.rtl h4, body.rtl h5, body.rtl h6,
+body.rtl .entry-content h1, body.rtl .entry-content h2, body.rtl .entry-content h3 {
+	font-family: var(--hs-fa);
+	font-weight: 500;
+	line-height: 1.5;
+	letter-spacing: 0;
+}
+
+p {
+	margin-bottom: 1.15em;
+}
+
+a {
+	color: var(--hs-botanical);
+	text-decoration: none;
+	transition: color 0.25s var(--hs-ease);
+}
+
+a:hover,
+a:focus {
+	color: var(--hs-forest);
+}
+
+::selection {
+	background: var(--hs-sage);
+	color: var(--hs-forest);
+}
+
+/* Elementor pages sit flush under the header. */
+.elementor-page .site-content,
+.elementor-template-full-width .site-content {
+	padding: 0;
+}
+
+.ast-container,
+.elementor-section.elementor-section-boxed > .elementor-container {
+	max-width: 1240px;
+}
+
+/* -------------------------------------------------------------- header */
+
+.site-header {
+	position: sticky;
+	top: 0;
+	z-index: 99;
+	background-color: var(--hs-ivory);
+	border-bottom: 1px solid transparent;
+	transition: box-shadow 0.35s var(--hs-ease), border-color 0.35s var(--hs-ease);
+}
+
+.site-header.hs-header--scrolled {
+	border-bottom-color: var(--hs-line);
+	box-shadow: 0 18px 40px -34px rgba(18, 61, 45, 0.55);
+}
+
+.site-header .ast-primary-header-bar,
+.site-header .main-header-bar {
+	background-color: transparent;
+	border-bottom: 0;
+}
+
+.site-header .site-header-primary-section-left,
+.site-header .site-header-primary-section-right {
+	min-height: 84px;
+}
+
+/* Wordmark: the approved HAPPY SHOT lettering, set in type — no invented logo. */
+.site-title,
+.site-title a {
+	font-family: var(--hs-serif);
+	font-size: 21px;
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: 0.28em;
+	text-transform: uppercase;
+	color: var(--hs-forest) !important;
+	text-decoration: none;
+}
+
+body.rtl .site-title,
+body.rtl .site-title a {
+	font-family: var(--hs-fa);
+	font-size: 20px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+}
+
+.site-description {
+	display: none;
+}
+
+.custom-logo-link img {
+	max-height: 46px;
+	width: auto;
+}
+
+/* Primary navigation */
+.main-header-menu > .menu-item > .menu-link {
+	font-family: var(--hs-sans);
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 0.15em;
+	text-transform: uppercase;
+	color: var(--hs-ink);
+	padding: 6px 0;
+	margin: 0 17px;
+	background: none;
+	position: relative;
+}
+
+body.rtl .main-header-menu > .menu-item > .menu-link {
+	font-family: var(--hs-fa);
+	font-size: 15px;
+	font-weight: 500;
+	letter-spacing: 0;
+	text-transform: none;
+	margin: 0 14px;
+}
+
+.main-header-menu > .menu-item > .menu-link::after {
+	content: '';
+	position: absolute;
+	inset-inline-start: 0;
+	bottom: -2px;
+	width: 0;
+	height: 1px;
+	background: var(--hs-gold);
+	transition: width 0.35s var(--hs-ease);
+}
+
+.main-header-menu > .menu-item > .menu-link:hover::after,
+.main-header-menu > .current-menu-item > .menu-link::after {
+	width: 100%;
+}
+
+.main-header-menu > .menu-item > .menu-link:hover,
+.main-header-menu > .current-menu-item > .menu-link {
+	color: var(--hs-forest) !important;
+	background: none;
+}
+
+/* Distributor CTA inside the menu (Astra has no free header button). */
+.main-header-menu > .hs-nav-cta > .menu-link {
+	border: 1px solid var(--hs-forest);
+	border-radius: 999px;
+	padding: 11px 22px;
+	margin-inline-start: 14px;
+	color: var(--hs-forest);
+	transition: background-color 0.3s var(--hs-ease), color 0.3s var(--hs-ease);
+}
+
+.main-header-menu > .hs-nav-cta > .menu-link::after {
+	display: none;
+}
+
+.main-header-menu > .hs-nav-cta > .menu-link:hover {
+	background: var(--hs-forest);
+	color: var(--hs-ivory) !important;
+}
+
+/* Mobile toggle */
+.ast-mobile-menu-trigger-minimal,
+.main-header-menu-toggle {
+	color: var(--hs-forest);
+}
+
+.ast-mobile-header-content,
+.ast-mobile-popup-content {
+	background: var(--hs-ivory);
+}
+
+/* ---------------------------------------------------- language switcher */
+
+.hs-lang {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	font-family: var(--hs-sans);
+	font-size: 12px;
+	letter-spacing: 0.1em;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.hs-lang__item {
+	color: var(--hs-muted);
+	text-decoration: none;
+	transition: color 0.25s var(--hs-ease);
+}
+
+.hs-lang__item:hover {
+	color: var(--hs-forest);
+}
+
+.hs-lang__item.is-active {
+	color: var(--hs-forest);
+	font-weight: 500;
+}
+
+body.rtl .hs-lang__item.is-active {
+	font-weight: 700;
+}
+
+.hs-lang__sep {
+	color: var(--hs-gold);
+	opacity: 0.75;
+}
+
+.menu-item.hs-lang-menu-item {
+	display: flex;
+	align-items: center;
+	margin-inline-start: 18px;
+	padding-inline-start: 18px;
+	border-inline-start: 1px solid var(--hs-line);
+}
+
+.menu-item.hs-lang-menu-item > a {
+	display: none;
+}
+
+/* -------------------------------------------------------------- footer */
+
+.site-footer,
+.hs-footer {
+	background-color: var(--hs-forest);
+	color: #d9e4d5;
+}
+
+.hs-footer {
+	margin-top: 0;
+	padding: 0;
+}
+
+.hs-footer__inner {
+	max-width: 1240px;
+	margin: 0 auto;
+	padding: 76px 24px 56px;
+	display: grid;
+	grid-template-columns: 1.5fr 1fr 1fr 1.1fr;
+	gap: 40px 48px;
+}
+
+.hs-footer__col {
+	min-width: 0;
+}
+
+.hs-footer__bottom {
+	border-top: 1px solid rgba(247, 246, 238, 0.12);
+}
+
+.hs-footer__bottom-inner {
+	max-width: 1240px;
+	margin: 0 auto;
+	padding: 22px 24px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+	flex-wrap: wrap;
+}
+
+.hs-footer__copy {
+	margin: 0;
+	font-size: 12.5px;
+	letter-spacing: 0.03em;
+	color: #a9bda2;
+}
+
+@media (max-width: 1024px) {
+	.hs-footer__inner {
+		grid-template-columns: 1fr 1fr;
+		padding-top: 56px;
+	}
+}
+
+@media (max-width: 640px) {
+	.hs-footer__inner {
+		grid-template-columns: 1fr;
+		gap: 30px;
+	}
+}
+
+.site-footer .widget {
+	margin-bottom: 26px;
+}
+
+.site-footer .widget-title,
+.site-footer h2,
+.site-footer h3 {
+	font-family: var(--hs-sans);
+	font-size: 11px;
+	font-weight: 500;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: #f2f5ee;
+	margin-bottom: 20px;
+}
+
+body.rtl .site-footer .widget-title,
+body.rtl .site-footer h2,
+body.rtl .site-footer h3 {
+	font-family: var(--hs-fa);
+	font-size: 14px;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.site-footer a {
+	color: #cbdcc4;
+}
+
+.site-footer a:hover {
+	color: var(--hs-white);
+}
+
+.site-footer .widget ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.site-footer .widget ul li {
+	margin-bottom: 11px;
+	font-size: 14.5px;
+}
+
+body.rtl .site-footer .widget ul li {
+	font-size: 15px;
+}
+
+.hs-footer-brand .hs-footer-brand__name {
+	font-family: var(--hs-serif);
+	font-size: 19px;
+	letter-spacing: 0.26em;
+	text-transform: uppercase;
+	color: var(--hs-ivory);
+	display: block;
+	margin-bottom: 16px;
+}
+
+body.rtl .hs-footer-brand .hs-footer-brand__name {
+	font-family: var(--hs-fa);
+	letter-spacing: 0.02em;
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.hs-footer-brand p {
+	font-size: 14.5px;
+	line-height: 1.85;
+	color: #b9cbb2;
+	max-width: 34ch;
+}
+
+.hs-contact {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.hs-contact__row {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	margin-bottom: 14px;
+}
+
+.hs-contact__label {
+	font-size: 10.5px;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: #8fa989;
+}
+
+body.rtl .hs-contact__label {
+	font-family: var(--hs-fa);
+	letter-spacing: 0;
+	font-size: 12px;
+}
+
+.hs-contact__value {
+	font-size: 14.5px;
+	color: #dbe7d6;
+	line-height: 1.6;
+}
+
+.hs-social {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 18px;
+	margin-top: 6px;
+}
+
+.hs-social__link {
+	font-size: 12px;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: #cbdcc4;
+	border-bottom: 1px solid rgba(198, 164, 92, 0.45);
+	padding-bottom: 2px;
+}
+
+.hs-social__link:hover {
+	color: var(--hs-white);
+	border-bottom-color: var(--hs-gold);
+}
+
+.site-below-footer-wrap {
+	border-top: 1px solid rgba(247, 246, 238, 0.12);
+	padding: 20px 0;
+}
+
+.site-below-footer-wrap .ast-footer-copyright,
+.site-below-footer-wrap p {
+	font-size: 12.5px;
+	letter-spacing: 0.04em;
+	color: #a9bda2;
+}
+
+.ast-footer-copyright .hs-lang {
+	margin-inline-start: 14px;
+}
+
+.site-footer .hs-lang__item {
+	color: #a9bda2;
+}
+
+.site-footer .hs-lang__item.is-active,
+.site-footer .hs-lang__item:hover {
+	color: var(--hs-white);
+}
+
+/* --------------------------------------------------- elementor basics */
+
+.elementor-page .elementor-section,
+.elementor-page .elementor-column,
+.elementor-page .elementor-widget {
+	transition: none;
+}
+
+.elementor-widget-heading .elementor-heading-title {
+	text-wrap: balance;
+}
+
+.elementor-widget-text-editor {
+	color: var(--hs-ink);
+}
+
+.elementor-widget-text-editor p:last-child {
+	margin-bottom: 0;
+}
+
+.elementor-widget-image img {
+	display: block;
+}
+
+/* Buttons keep one shape everywhere, so new owner-made buttons match. */
+.elementor-widget-button .elementor-button {
+	border-radius: 999px;
+	font-family: var(--hs-sans);
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	padding: 17px 34px;
+	line-height: 1.1;
+	transition: transform 0.35s var(--hs-ease), background-color 0.35s var(--hs-ease),
+		color 0.35s var(--hs-ease), border-color 0.35s var(--hs-ease);
+}
+
+body.rtl .elementor-widget-button .elementor-button {
+	font-family: var(--hs-fa);
+	font-size: 14px;
+	font-weight: 500;
+	letter-spacing: 0;
+	text-transform: none;
+	padding: 15px 32px;
+}
+
+.elementor-widget-button .elementor-button:hover {
+	transform: translateY(-2px);
+}
+
+/* Ghost variant */
+.elementor-widget-button.hs-btn-ghost .elementor-button {
+	background-color: transparent;
+	border: 1px solid rgba(24, 57, 45, 0.42);
+	color: var(--hs-forest);
+}
+
+.elementor-widget-button.hs-btn-ghost .elementor-button:hover {
+	background-color: var(--hs-forest);
+	border-color: var(--hs-forest);
+	color: var(--hs-ivory);
+}
+
+/* On dark sections */
+.hs-dark .elementor-widget-button.hs-btn-ghost .elementor-button {
+	border-color: rgba(247, 246, 238, 0.4);
+	color: var(--hs-ivory);
+}
+
+.hs-dark .elementor-widget-button.hs-btn-ghost .elementor-button:hover {
+	background-color: var(--hs-ivory);
+	border-color: var(--hs-ivory);
+	color: var(--hs-forest);
+}
+
+/* Eyebrow / kicker line above a headline */
+.hs-eyebrow .elementor-heading-title {
+	font-family: var(--hs-sans);
+	font-size: 11px;
+	font-weight: 500;
+	letter-spacing: 0.3em;
+	text-transform: uppercase;
+	color: var(--hs-botanical);
+}
+
+body.rtl .hs-eyebrow .elementor-heading-title {
+	font-family: var(--hs-fa);
+	font-size: 13px;
+	letter-spacing: 0.04em;
+	text-transform: none;
+}
+
+.hs-dark .hs-eyebrow .elementor-heading-title {
+	color: #b6cbaa;
+}
+
+/* Hairline rule under a section title */
+.hs-rule .elementor-divider-separator {
+	border-top-width: 1px;
+	border-top-color: rgba(198, 164, 92, 0.55);
+	width: 64px;
+}
+
+/* ----------------------------------------------------------- hero */
+
+.hs-hero {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+}
+
+.hs-hero::before {
+	content: '';
+	position: absolute;
+	z-index: 0;
+	top: 50%;
+	inset-inline-end: 1%;
+	width: min(54vw, 700px);
+	aspect-ratio: 1;
+	transform: translateY(-50%);
+	border-radius: 50%;
+	background: radial-gradient(circle at 32% 26%, #f1f6e8 0%, #dce7d2 52%, #cadcbe 100%);
+}
+
+.hs-hero > .elementor-container {
+	position: relative;
+	z-index: 1;
+}
+
+.hs-hero__bottle img {
+	filter: drop-shadow(0 46px 54px rgba(18, 61, 45, 0.2));
+}
+
+/* ------------------------------------------------------ flavor cards */
+
+.hs-card {
+	border-radius: 22px;
+	transition: transform 0.55s var(--hs-ease), box-shadow 0.55s var(--hs-ease);
+	will-change: transform;
+}
+
+.hs-card .elementor-widget-image img {
+	transition: transform 0.9s var(--hs-ease);
+}
+
+.hs-card:hover {
+	transform: translateY(-6px);
+	box-shadow: var(--hs-shadow);
+}
+
+.hs-card:hover .elementor-widget-image img {
+	transform: scale(1.04);
+}
+
+.hs-card .hs-card__name .elementor-heading-title {
+	font-size: 25px;
+	line-height: 1.15;
+}
+
+body.rtl .hs-card .hs-card__name .elementor-heading-title {
+	font-size: 22px;
+	line-height: 1.6;
+}
+
+.hs-card .elementor-widget-button .elementor-button {
+	background: none;
+	border: 0;
+	padding: 0;
+	color: var(--hs-forest);
+	font-size: 11.5px;
+	letter-spacing: 0.14em;
+	border-bottom: 1px solid rgba(24, 57, 45, 0.28);
+	border-radius: 0;
+}
+
+.hs-card .elementor-widget-button .elementor-button:hover {
+	color: var(--hs-botanical);
+	border-bottom-color: var(--hs-botanical);
+	transform: none;
+	background: none;
+}
+
+/* Feature / value icons */
+.hs-icon-box .elementor-icon-box-title {
+	font-family: var(--hs-serif);
+	font-size: 20px;
+}
+
+body.rtl .hs-icon-box .elementor-icon-box-title {
+	font-family: var(--hs-fa);
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.hs-icon-box .elementor-icon-box-description {
+	font-size: 14.5px;
+	color: var(--hs-muted);
+	line-height: 1.8;
+}
+
+.hs-icon-box .elementor-icon {
+	font-size: 26px;
+	color: var(--hs-botanical);
+}
+
+.hs-icon-box .elementor-icon i,
+.hs-icon-box .elementor-icon svg {
+	stroke-width: 1;
+}
+
+/* ------------------------------------------------------------- stats */
+
+.hs-dark {
+	background-color: var(--hs-forest);
+	color: #dfe8d9;
+}
+
+.hs-dark .elementor-heading-title,
+.hs-dark h1, .hs-dark h2, .hs-dark h3 {
+	color: var(--hs-ivory);
+}
+
+.hs-dark .elementor-widget-text-editor,
+.hs-dark .elementor-widget-text-editor p {
+	color: #c3d3bc;
+}
+
+.hs-stat__value .elementor-heading-title,
+.hs-stat__value .elementor-counter-number {
+	font-family: var(--hs-serif);
+	font-size: 58px;
+	line-height: 1;
+	color: var(--hs-gold) !important;
+	letter-spacing: -0.02em;
+}
+
+.hs-stat__label .elementor-heading-title {
+	font-family: var(--hs-sans);
+	font-size: 11px;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+	color: #b6cbaa;
+	margin-top: 12px;
+}
+
+body.rtl .hs-stat__label .elementor-heading-title {
+	font-family: var(--hs-fa);
+	font-size: 13.5px;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+/* ------------------------------------------------------------- forms */
+
+.fluentform .ff-el-input--label label,
+.fluentform .ff-el-input--label {
+	font-family: var(--hs-sans);
+	font-size: 11px;
+	font-weight: 500;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--hs-botanical);
+	margin-bottom: 7px;
+	display: block;
+}
+
+body.rtl .fluentform .ff-el-input--label label {
+	font-family: var(--hs-fa);
+	font-size: 13px;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.fluentform .ff-el-form-control {
+	background-color: var(--hs-white);
+	border: 1px solid rgba(24, 57, 45, 0.16);
+	border-radius: 10px;
+	padding: 14px 16px;
+	font-family: var(--hs-sans);
+	font-size: 15px;
+	color: var(--hs-ink);
+	box-shadow: none;
+	height: auto;
+	min-height: 50px;
+	transition: border-color 0.25s var(--hs-ease), box-shadow 0.25s var(--hs-ease);
+}
+
+body.rtl .fluentform .ff-el-form-control {
+	font-family: var(--hs-fa);
+	font-size: 15px;
+}
+
+.fluentform .ff-el-form-control:focus {
+	border-color: var(--hs-gold);
+	outline: none;
+	box-shadow: 0 0 0 3px rgba(198, 164, 92, 0.18);
+}
+
+.fluentform textarea.ff-el-form-control {
+	min-height: 120px;
+}
+
+.fluentform .ff-btn-submit,
+.fluentform .ff-btn {
+	background-color: var(--hs-forest);
+	border: 1px solid var(--hs-forest);
+	border-radius: 999px;
+	color: var(--hs-ivory);
+	font-family: var(--hs-sans);
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	padding: 16px 34px;
+	transition: background-color 0.3s var(--hs-ease), transform 0.3s var(--hs-ease);
+}
+
+body.rtl .fluentform .ff-btn-submit {
+	font-family: var(--hs-fa);
+	font-size: 14px;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.fluentform .ff-btn-submit:hover {
+	background-color: var(--hs-botanical);
+	border-color: var(--hs-botanical);
+	transform: translateY(-2px);
+}
+
+.fluentform .error.text-danger,
+.fluentform .ff-el-is-error .error {
+	color: #a4453f;
+	font-size: 12.5px;
+	margin-top: 5px;
+}
+
+.fluentform .ff-el-form-control.ff-el-is-error {
+	border-color: #a4453f;
+}
+
+/* ------------------------------------------------------- CTA rows */
+
+.hs-actions > .elementor-container {
+	gap: 14px;
+	flex-wrap: wrap;
+}
+
+.hs-actions .elementor-column {
+	width: auto !important;
+	flex: 0 0 auto;
+}
+
+.hs-actions .elementor-widget-button {
+	margin-bottom: 0;
+}
+
+/* ------------------------------------------------- footer link lists */
+
+.hs-footer-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.hs-footer-list li {
+	margin-bottom: 10px;
+	font-size: 14.5px;
+}
+
+.hs-footer-list a {
+	color: #cbdcc4;
+	position: relative;
+}
+
+.hs-footer-list a:hover {
+	color: var(--hs-white);
+}
+
+.hs-footer-lang {
+	margin-top: 18px;
+}
+
+/* --------------------------------------------------- process steps */
+
+.hs-process > .elementor-container {
+	align-items: flex-start;
+}
+
+.hs-process .elementor-column {
+	border-inline-start: 1px solid rgba(247, 246, 238, 0.18);
+	padding-inline-start: 24px;
+}
+
+.hs-process .elementor-column:first-child {
+	border-inline-start: 0;
+	padding-inline-start: 0;
+}
+
+/* --------------------------------------------- form on a dark band */
+
+.hs-form-dark .fluentform .ff-el-input--label label {
+	color: #b6cbaa;
+}
+
+.hs-form-dark .fluentform .ff-el-form-control {
+	background-color: #ffffff;
+}
+
+.hs-form-dark .fluentform .ff-btn-submit {
+	background-color: var(--hs-gold);
+	border-color: var(--hs-gold);
+	color: #1c2a20;
+}
+
+.hs-form-dark .fluentform .ff-btn-submit:hover {
+	background-color: #d5b473;
+	border-color: #d5b473;
+}
+
+/* ----------------------------------------------------------- motion */
+
+.hs-reveal {
+	opacity: 0;
+	transform: translateY(18px);
+	transition: opacity 0.9s var(--hs-ease), transform 0.9s var(--hs-ease);
+}
+
+.hs-reveal.is-in {
+	opacity: 1;
+	transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hs-reveal {
+		opacity: 1;
+		transform: none;
+		transition: none;
+	}
+
+	html {
+		scroll-behavior: auto;
+	}
+}
+
+/* ------------------------------------------------------- responsive */
+
+@media (max-width: 1024px) {
+	.hs-hero::before {
+		width: min(72vw, 560px);
+		opacity: 0.9;
+	}
+
+	.site-header .site-header-primary-section-left,
+	.site-header .site-header-primary-section-right {
+		min-height: 74px;
+	}
+
+	.hs-stat__value .elementor-heading-title {
+		font-size: 44px;
+	}
+}
+
+@media (max-width: 767px) {
+	body {
+		font-size: 16px;
+	}
+
+	.hs-hero::before {
+		top: 38%;
+		inset-inline-end: -12%;
+		width: 88vw;
+		opacity: 0.75;
+	}
+
+	.site-title a {
+		font-size: 17px;
+		letter-spacing: 0.2em;
+	}
+
+	.menu-item.hs-lang-menu-item {
+		margin-inline-start: 0;
+		padding-inline-start: 0;
+		border-inline-start: 0;
+		padding-top: 8px;
+	}
+
+	.elementor-widget-button .elementor-button {
+		padding: 15px 26px;
+	}
+
+	.hs-card {
+		border-radius: 18px;
+	}
+
+	.site-footer {
+		padding-top: 54px;
+	}
+}
+
+/* Astra's scroll-to-top button, in brand colours. */
+.ast-scroll-top-icon,
+#ast-scroll-top {
+	background-color: var(--hs-forest) !important;
+	color: var(--hs-ivory) !important;
+	border-radius: 999px !important;
+	box-shadow: 0 14px 30px -18px rgba(18, 61, 45, 0.7);
+}
+
+.ast-scroll-top-icon:hover,
+#ast-scroll-top:hover {
+	background-color: var(--hs-botanical) !important;
+}
+
+/* Keep long words from breaking the layout on small screens. */
+body {
+	overflow-wrap: break-word;
+	word-wrap: break-word;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
